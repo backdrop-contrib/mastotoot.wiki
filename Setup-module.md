@@ -1,4 +1,4 @@
-After installation the module has to set up.
+After installation the module needs to be configured.
 
 Fist you have to set up a Mastodon Application with an access token:
 
