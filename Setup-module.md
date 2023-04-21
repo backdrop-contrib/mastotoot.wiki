@@ -24,7 +24,7 @@ If you actually want the module to do something, choose a "Content type for toot
 
 Hint: when still testing, it might make sense to switch the "Toot visibility" setting to unlisted or private.
 
-You might want to make sure, the token actually works. To do so switch to the "Verify token" tab.
+You might want to make sure, the token actually works. To do so switch to the "Verify credentials" tab.
 Hit the "Check" button. You should get a success message:
 
 ![verify-token](https://user-images.githubusercontent.com/842066/233644387-da0abc0f-5e6c-4eca-bcf6-b4939f84fccf.png)
