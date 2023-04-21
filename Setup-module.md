@@ -40,6 +40,6 @@ This is what a result might look like:
 
 ![status-post](https://user-images.githubusercontent.com/842066/233646069-4b09b541-6cd2-4fa3-b38a-d6fb3247b135.png)
 
-The first line is the node title, followed by the shortened body text (the configured "Field for additional text"), followed by hashtags converted from Backdrop taxonomy terms, followed by the link to your node.
+The first content line is the node title, followed by the shortened body text (the configured "Field for additional text"), followed by hashtags converted from Backdrop taxonomy terms, followed by the link to your node.
 
 If you want a card as link (a fancy formatted link), you have to setup metatags on your Backdrop site.
