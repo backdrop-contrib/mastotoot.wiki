@@ -1,10 +1,10 @@
 **Does sharing also work for scheduled nodes?**
 
-Yes, also when you're scheduling content to get published later, your content will get shared to Mastodon.
+Yes, also when you're scheduling content to get published later, your content will get shared to Mastodon, as soon as your content gets published.
 
 **Can I pause sharing my posts?**
 
-By setting the "Content type for toots" (on admin/config/services/mastotoot) to an empty value, you can stop sharing your posts site-wide. This has no effect on previously shared posts.
+By setting the "Content type for toots" (on admin/config/services/mastotoot) to "- None -", you can stop sharing your posts site-wide. This has no effect on previously shared posts.
 
 **Can I prevent single posts from sharing?**
 
