@@ -4,7 +4,7 @@ Yes, also when you're scheduling content to get published later, your content wi
 
 **Can I pause sharing my posts?**
 
-By setting the "Content type for toots" to an empty value, you can stop sharing your posts site-wide. This has no effect on previously shared posts.
+By setting the "Content type for toots" (on admin/config/services/mastotoot) to an empty value, you can stop sharing your posts site-wide. This has no effect on previously shared posts.
 
 **Can I prevent single posts from sharing?**
 
@@ -12,8 +12,8 @@ As long as your posts are still unpublished or when creating new content, there'
 
 **Can I "un-share" a shared post?**
 
-You can delete remote posts in two ways: either by deleting them remotely (on Mastodon), or by unpublishing them on your Backdrop site.
+You can delete remote posts in two ways: either by deleting them remotely (on Mastodon), or by unpublishing that content on your Backdrop site. It's not necessary to delete the local content, unpublishing alone does the trick. If you delete shared content, the remote toot will get deleted, too.
 
 **Is old content also shared, when enabling the module?**
 
-No, old and already published content isn't shared. Only if you publish an old and previously unpublished node, it will get shared.
+No, old and already published content isn't touched. Only if you publish an old and previously unpublished node, it will get shared.
