@@ -8,7 +8,7 @@ By setting the "Content type for toots" (on admin/config/services/mastotoot) to 
 
 **Can I prevent single posts from sharing?**
 
-As long as your posts are still unpublished or when creating new content, there's a checkbox to prevent sharing for this one node. This also works for scheduled publishing (when the node gets published on cron run).
+As long as your posts are still unpublished or when creating new content, there's a checkbox in the content form's publishing actions fieldset to prevent sharing for this one node. This also works for scheduled publishing (when the node gets published on cron run).
 
 **Can I "un-share" a shared post?**
 
