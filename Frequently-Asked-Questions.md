@@ -12,7 +12,7 @@ As long as your posts are still unpublished or when creating new content, there'
 
 **Can I "un-share" a shared post?**
 
-You can delete remote posts in two ways: either by deleting them remotely (on Mastodon), or by unpublishing that content on your Backdrop site. It's not necessary to delete the local content, unpublishing alone does the trick. If you delete shared content, the remote toot will get deleted, too.
+You can delete remote posts in two ways: either by deleting them remotely (on Mastodon), or by unpublishing that content on your Backdrop site. It's not necessary to delete the local content, unpublishing alone does the trick. If you delete content in Backdrop, the remote toot will get deleted, too.
 
 **Is old content also shared, when enabling the module?**
 
