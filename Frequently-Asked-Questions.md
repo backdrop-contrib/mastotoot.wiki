@@ -1,0 +1,19 @@
+**Does sharing also work for scheduled nodes?**
+
+Yes, also when you're scheduling content to get published later, your content will get shared to Mastodon.
+
+**Can I pause sharing my posts?**
+
+By setting the "Content type for toots" to an empty value, you can stop sharing your posts site-wide. This has no effect on previously shared posts.
+
+**Can I prevent single posts from sharing?**
+
+As long as your posts are still unpublished or when creating new content, there's a checkbox to prevent sharing for this one node. This also works for scheduled publishing (when the node gets published on cron run).
+
+**Can I "un-share" a shared post?**
+
+You can delete remote posts in two ways: either by deleting them remotely (on Mastodon), or by unpublishing them on your Backdrop site.
+
+**Is old content also shared, when enabling the module?**
+
+No, old and already published content isn't shared. Only if you publish an old and previously unpublished node, it will get shared.
