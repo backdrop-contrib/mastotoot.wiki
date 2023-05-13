@@ -17,3 +17,11 @@ You can delete remote posts in two ways: either by deleting them remotely (on Ma
 **Is old content also shared, when enabling the module?**
 
 No, old and already published content isn't touched. Only if you publish an old and previously unpublished node, it will get shared.
+
+**Can I use my custom entity with Mastodon Toot**
+
+No, this module really only works with nodes.
+
+**Does this module also upload media (images, videos, audio...) to my Mastodon instance?**
+
+No, this module is very simple and doesn't handle media files at all. At least, for now.
