@@ -25,3 +25,7 @@ No, this module really only works with nodes.
 **Does this module also upload media (images, videos, audio...) to my Mastodon instance?**
 
 No, this module is very simple and doesn't handle media files at all. At least, for now.
+
+**What's the "Override base URL" setting good for?**
+
+Depending on how your cron job for Backdrop CMS runs, it can be necessary to override the base URL. Mostly, if you run cron directly with Bee. In that case, Backdrop doesn't "know" what the public URL to your site is. If you run cron the usual way (like described on admin/config/system/cron), this setting shouldn't be necessary.
